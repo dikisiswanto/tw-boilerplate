@@ -20,7 +20,7 @@
     "lint:fix": "biome check --write scripts src/scripts"
   },
   "devDependencies": {
-    "@babel/cli": "8.0.4",
+    "@babel/cli": "8.1.5",
     "@babel/core": "8.0.1",
     "@babel/preset-env": "8.0.2",
     "@biomejs/biome": "2.5.11",
